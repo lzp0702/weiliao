@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html>
   <head>
-    <link rel="stylesheet" href="./assets/uni.e0552a96.css">
+    <link rel="stylesheet" href="./assets/uni.c8a15b8f.css">
 
     <meta charset="UTF-8" />
     <script>
@@ -12,10 +12,15 @@
         (coverSupport ? ', viewport-fit=cover' : '') + '" />')
     </script>
     <title>微聊</title>
+    <!-- 预装 Quill，避免 H5 的 <editor> 还要从 unpkg 拉脚本 -->
+    <script>
+      window.hljs = window.hljs || { highlightElement: function () {}, highlightAuto: function () { return { value: '' } } };
+    </script>
+    <script src="./static/vendor/quill.min.js"></script>
     <!--preload-links-->
     <!--app-context-->
-    <script type="module" crossorigin src="./assets/index-DEz6MQ21.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-DcL4yFus.css">
+    <script type="module" crossorigin src="./assets/index-du1T3z2i.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-DZ2QajgX.css">
   </head>
   <body>
     <div id="app"><!--app-html--></div>
