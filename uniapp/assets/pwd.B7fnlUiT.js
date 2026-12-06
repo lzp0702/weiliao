@@ -1,0 +1,1 @@
+function t(t){return!(t.length<8||t.length>16)&&(/[A-Za-z]/.test(t)&&/\d/.test(t))}function e(t){return t.length<8||t.length>16?"密码长度应为 8 到 16 位":/[A-Za-z]/.test(t)&&/\d/.test(t)?"":"密码需同时包含字母和数字"}export{e as a,t as p};
