@@ -1,0 +1,1 @@
+import{bu as n}from"./index-DIAIBtlK.js";import{D as o}from"./countries.C0ybrMKB.js";const a=n({country:{...o},phone:"",nick:"",avatar:"",pwd:"",account:""});function t(){Object.assign(a,{country:{...o},phone:"",nick:"",avatar:"",pwd:"",account:""})}export{a as f,t as r};
