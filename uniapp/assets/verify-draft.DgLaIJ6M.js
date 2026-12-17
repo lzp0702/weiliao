@@ -1,1 +1,0 @@
-import{a8 as e}from"./index-DOcL3NXu.js";const o=e({reqId:"",remark:"",memo:"",phones:[],photos:[],tagIds:[],perm:"all"});function r(e){o.reqId!==e&&(o.reqId=e,o.remark="",o.memo="",o.phones=[],o.photos=[],o.tagIds=[],o.perm="all")}export{r,o as v};
