@@ -1,0 +1,1 @@
+import{a8 as a}from"./index-DOcL3NXu.js";import{D as n}from"./countries.D8NVXm3U.js";const o=a({country:{...n},phone:"",nick:"",avatar:"",pwd:"",account:""});function t(){Object.assign(o,{country:{...n},phone:"",nick:"",avatar:"",pwd:"",account:""})}export{o as f,t as r};
